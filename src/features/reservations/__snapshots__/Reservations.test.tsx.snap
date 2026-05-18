@@ -1,0 +1,3384 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Testing reservations view 1`] = `
+<div>
+  <div
+    class="chakra-stack css-w0lo7x"
+  >
+    <h2
+      class="chakra-heading css-1rlekii"
+    >
+      Reservations
+    </h2>
+    <div
+      class="chakra-stack css-1lfef2u"
+    >
+      <div
+        class="chakra-field__root css-13f87cb"
+        data-part="root"
+        data-scope="field"
+        id="field::_r_1_"
+        role="group"
+      >
+        <label
+          class="chakra-field__label css-65zcwe"
+          data-part="label"
+          data-scope="field"
+          for="_r_1_"
+          id="field::_r_1_::label"
+        >
+          Nombre del pasajero
+        </label>
+        <input
+          class="chakra-input css-ee9xfg"
+          data-part="input"
+          data-scope="field"
+          data-testid="passenger-name-input"
+          id="_r_1_"
+          placeholder="Ej. Ana Torres"
+          value=""
+        />
+      </div>
+      <div
+        class="chakra-field__root css-13f87cb"
+        data-part="root"
+        data-scope="field"
+        id="field::_r_2_"
+        role="group"
+      >
+        <label
+          class="chakra-field__label css-65zcwe"
+          data-part="label"
+          data-scope="field"
+          for="_r_2_"
+          id="field::_r_2_::label"
+        >
+          Número de reservación
+        </label>
+        <input
+          class="chakra-input css-ee9xfg"
+          data-part="input"
+          data-scope="field"
+          data-testid="reservation-number-input"
+          id="_r_2_"
+          placeholder="Ej. AX321"
+          value=""
+        />
+      </div>
+      <button
+        class="chakra-button css-1chxk3a"
+        data-testid="search-submit-button"
+        type="submit"
+      >
+        Buscar
+      </button>
+    </div>
+    <div
+      class="chakra-stack css-kzjvz"
+    >
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Ana Torres
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                AX321
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Madrid
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                miércoles, 21 de mayo de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-AX321"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Luis Romero
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                BY219
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Santiago de Chile
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                lunes, 2 de junio de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-BY219"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                María López
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                CZ877
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                New York
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                domingo, 11 de mayo de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-CZ877"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Jorge Fernández
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                DL130
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Buenos Aires
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                miércoles, 28 de mayo de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-DL130"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Sofía Sánchez
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                EN312
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Roma
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                lunes, 9 de junio de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-EN312"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Carlos Mendoza
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                FT104
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Londres
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                sábado, 17 de mayo de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-FT104"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Elena Ramírez
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                GG553
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                París
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                sábado, 31 de mayo de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-GG553"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Martín Salas
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                HA204
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                San Pablo
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                martes, 3 de junio de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-HA204"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Carmen Ruiz
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                IL987
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Lima
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                sábado, 24 de mayo de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-IL987"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Federico Gómez
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                JP111
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Tokio
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                viernes, 13 de junio de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-JP111"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="chakra-stack css-kzjvz"
+    />
+    <div
+      class="chakra-group css-bs4sm6"
+    >
+      <button
+        class="chakra-button css-1a72x65"
+        data-first=""
+        data-group-item=""
+        data-testid="prev-page-button"
+        disabled=""
+        style="--group-count: 3; --group-index: 0;"
+        type="button"
+      >
+        Prev
+      </button>
+      <div
+        class="css-1bk5a1r"
+        data-between=""
+        data-group-item=""
+        style="--group-count: 3; --group-index: 1;"
+      >
+        <p
+          class="css-nh0ii3"
+        >
+          Página 
+          1
+           de 
+          2
+        </p>
+      </div>
+      <button
+        class="chakra-button css-1a72x65"
+        data-group-item=""
+        data-last=""
+        data-testid="next-page-button"
+        style="--group-count: 3; --group-index: 2;"
+        type="button"
+      >
+        Next
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Testing reservations view 2`] = `
+<div>
+  <div
+    class="chakra-stack css-w0lo7x"
+  >
+    <h2
+      class="chakra-heading css-1rlekii"
+    >
+      Reservations
+    </h2>
+    <div
+      class="chakra-stack css-1lfef2u"
+    >
+      <div
+        class="chakra-field__root css-13f87cb"
+        data-part="root"
+        data-scope="field"
+        id="field::_r_1_"
+        role="group"
+      >
+        <label
+          class="chakra-field__label css-65zcwe"
+          data-part="label"
+          data-scope="field"
+          for="_r_1_"
+          id="field::_r_1_::label"
+        >
+          Nombre del pasajero
+        </label>
+        <input
+          class="chakra-input css-ee9xfg"
+          data-part="input"
+          data-scope="field"
+          data-testid="passenger-name-input"
+          id="_r_1_"
+          placeholder="Ej. Ana Torres"
+          value=""
+        />
+      </div>
+      <div
+        class="chakra-field__root css-13f87cb"
+        data-part="root"
+        data-scope="field"
+        id="field::_r_2_"
+        role="group"
+      >
+        <label
+          class="chakra-field__label css-65zcwe"
+          data-part="label"
+          data-scope="field"
+          for="_r_2_"
+          id="field::_r_2_::label"
+        >
+          Número de reservación
+        </label>
+        <input
+          class="chakra-input css-ee9xfg"
+          data-part="input"
+          data-scope="field"
+          data-testid="reservation-number-input"
+          id="_r_2_"
+          placeholder="Ej. AX321"
+          value=""
+        />
+      </div>
+      <button
+        class="chakra-button css-1chxk3a"
+        data-testid="search-submit-button"
+        type="submit"
+      >
+        Buscar
+      </button>
+    </div>
+    <div
+      class="chakra-stack css-kzjvz"
+    >
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Lucía Blanco
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                KX001
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Toronto
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                jueves, 29 de mayo de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-KX001"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Pablo Castro
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                LM222
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Montevideo
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                martes, 27 de mayo de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-LM222"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Julieta Pérez
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                MN345
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Bogotá
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                domingo, 8 de junio de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-MN345"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Sebastián Vera
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                NO459
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Miami
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                viernes, 6 de junio de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-NO459"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Florencia Rivas
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                OP567
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Lisboa
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                lunes, 19 de mayo de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-OP567"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Tomás Aguilar
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                PQ678
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Estambul
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                martes, 10 de junio de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-PQ678"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Laura Duarte
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                QR789
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Dubái
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                lunes, 26 de mayo de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-QR789"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Gabriel Díaz
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                RS890
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Los Ángeles
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                domingo, 1 de junio de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-RS890"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Valentina Silva
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                ST901
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Barcelona
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                miércoles, 4 de junio de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-ST901"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Ignacio León
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                TU012
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Ciudad de México
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                sábado, 7 de junio de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-TU012"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="chakra-stack css-kzjvz"
+    />
+    <div
+      class="chakra-group css-bs4sm6"
+    >
+      <button
+        class="chakra-button css-1a72x65"
+        data-first=""
+        data-group-item=""
+        data-testid="prev-page-button"
+        style="--group-count: 3; --group-index: 0;"
+        type="button"
+      >
+        Prev
+      </button>
+      <div
+        class="css-1bk5a1r"
+        data-between=""
+        data-group-item=""
+        style="--group-count: 3; --group-index: 1;"
+      >
+        <p
+          class="css-nh0ii3"
+        >
+          Página 
+          2
+           de 
+          2
+        </p>
+      </div>
+      <button
+        class="chakra-button css-1a72x65"
+        data-group-item=""
+        data-last=""
+        data-testid="next-page-button"
+        disabled=""
+        style="--group-count: 3; --group-index: 2;"
+        type="button"
+      >
+        Next
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Testing reservations view 3`] = `
+<div>
+  <div
+    class="chakra-stack css-w0lo7x"
+  >
+    <h2
+      class="chakra-heading css-1rlekii"
+    >
+      Reservations
+    </h2>
+    <div
+      class="chakra-stack css-1lfef2u"
+    >
+      <div
+        class="chakra-field__root css-13f87cb"
+        data-part="root"
+        data-scope="field"
+        id="field::_r_1_"
+        role="group"
+      >
+        <label
+          class="chakra-field__label css-65zcwe"
+          data-part="label"
+          data-scope="field"
+          for="_r_1_"
+          id="field::_r_1_::label"
+        >
+          Nombre del pasajero
+        </label>
+        <input
+          class="chakra-input css-ee9xfg"
+          data-part="input"
+          data-scope="field"
+          data-testid="passenger-name-input"
+          id="_r_1_"
+          placeholder="Ej. Ana Torres"
+          value=""
+        />
+      </div>
+      <div
+        class="chakra-field__root css-13f87cb"
+        data-part="root"
+        data-scope="field"
+        id="field::_r_2_"
+        role="group"
+      >
+        <label
+          class="chakra-field__label css-65zcwe"
+          data-part="label"
+          data-scope="field"
+          for="_r_2_"
+          id="field::_r_2_::label"
+        >
+          Número de reservación
+        </label>
+        <input
+          class="chakra-input css-ee9xfg"
+          data-part="input"
+          data-scope="field"
+          data-testid="reservation-number-input"
+          id="_r_2_"
+          placeholder="Ej. AX321"
+          value=""
+        />
+      </div>
+      <button
+        class="chakra-button css-1chxk3a"
+        data-testid="search-submit-button"
+        type="submit"
+      >
+        Buscar
+      </button>
+    </div>
+    <div
+      class="chakra-stack css-kzjvz"
+    >
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Ana Torres
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                AX321
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Madrid
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                miércoles, 21 de mayo de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-AX321"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Luis Romero
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                BY219
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Santiago de Chile
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                lunes, 2 de junio de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-BY219"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                María López
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                CZ877
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                New York
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                domingo, 11 de mayo de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-CZ877"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Jorge Fernández
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                DL130
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Buenos Aires
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                miércoles, 28 de mayo de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-DL130"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Sofía Sánchez
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                EN312
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Roma
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                lunes, 9 de junio de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-EN312"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Carlos Mendoza
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                FT104
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Londres
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                sábado, 17 de mayo de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-FT104"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Elena Ramírez
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                GG553
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                París
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                sábado, 31 de mayo de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-GG553"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Martín Salas
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                HA204
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                San Pablo
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                martes, 3 de junio de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-HA204"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Carmen Ruiz
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                IL987
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Lima
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                sábado, 24 de mayo de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-IL987"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Federico Gómez
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                JP111
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Tokio
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                viernes, 13 de junio de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-JP111"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="chakra-stack css-kzjvz"
+    />
+    <div
+      class="chakra-group css-bs4sm6"
+    >
+      <button
+        class="chakra-button css-1a72x65"
+        data-first=""
+        data-group-item=""
+        data-testid="prev-page-button"
+        disabled=""
+        style="--group-count: 3; --group-index: 0;"
+        type="button"
+      >
+        Prev
+      </button>
+      <div
+        class="css-1bk5a1r"
+        data-between=""
+        data-group-item=""
+        style="--group-count: 3; --group-index: 1;"
+      >
+        <p
+          class="css-nh0ii3"
+        >
+          Página 
+          1
+           de 
+          2
+        </p>
+      </div>
+      <button
+        class="chakra-button css-1a72x65"
+        data-group-item=""
+        data-last=""
+        data-testid="next-page-button"
+        style="--group-count: 3; --group-index: 2;"
+        type="button"
+      >
+        Next
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Testing reservations view 4`] = `
+<div>
+  <div
+    class="chakra-stack css-w0lo7x"
+  >
+    <h2
+      class="chakra-heading css-1rlekii"
+    >
+      Reservations
+    </h2>
+    <div
+      class="chakra-stack css-1lfef2u"
+    >
+      <div
+        class="chakra-field__root css-13f87cb"
+        data-part="root"
+        data-scope="field"
+        id="field::_r_1_"
+        role="group"
+      >
+        <label
+          class="chakra-field__label css-65zcwe"
+          data-part="label"
+          data-scope="field"
+          for="_r_1_"
+          id="field::_r_1_::label"
+        >
+          Nombre del pasajero
+        </label>
+        <input
+          class="chakra-input css-ee9xfg"
+          data-part="input"
+          data-scope="field"
+          data-testid="passenger-name-input"
+          id="_r_1_"
+          placeholder="Ej. Ana Torres"
+          value="Ana Torres"
+        />
+      </div>
+      <div
+        class="chakra-field__root css-13f87cb"
+        data-part="root"
+        data-scope="field"
+        id="field::_r_2_"
+        role="group"
+      >
+        <label
+          class="chakra-field__label css-65zcwe"
+          data-part="label"
+          data-scope="field"
+          for="_r_2_"
+          id="field::_r_2_::label"
+        >
+          Número de reservación
+        </label>
+        <input
+          class="chakra-input css-ee9xfg"
+          data-part="input"
+          data-scope="field"
+          data-testid="reservation-number-input"
+          id="_r_2_"
+          placeholder="Ej. AX321"
+          value="AX321"
+        />
+      </div>
+      <button
+        class="chakra-button css-1chxk3a"
+        data-testid="search-submit-button"
+        type="submit"
+      >
+        Buscar
+      </button>
+    </div>
+    <div
+      class="chakra-stack css-kzjvz"
+    >
+      <div
+        class="chakra-card__root css-c2kfqc"
+      >
+        <div
+          class="chakra-card__header css-aesgey"
+        >
+          <div
+            class="css-kzqmtb"
+          >
+            <div
+              class="chakra-stack css-ryi8m5"
+            >
+              <p
+                class="css-mq9eh"
+              >
+                Ana Torres
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Reserva #
+                AX321
+              </p>
+            </div>
+            <span
+              class="chakra-badge css-1ks7xwu"
+            >
+              ACTIVA
+            </span>
+          </div>
+        </div>
+        <div
+          class="chakra-card__body css-11e8ur2"
+        >
+          <div
+            class="chakra-stack css-18abhre"
+          >
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                DESTINO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                Madrid
+              </p>
+            </div>
+            <span
+              aria-orientation="horizontal"
+              class="chakra-separator css-1b65dgi"
+              role="separator"
+            />
+            <div>
+              <p
+                class="css-10mf5hw"
+              >
+                FECHA DE REGRESO
+              </p>
+              <p
+                class="css-l0zmib"
+              >
+                miércoles, 21 de mayo de 2025
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chakra-card__footer css-lkmatp"
+        >
+          <div
+            class="chakra-stack css-1nca6al"
+          >
+            <button
+              class="chakra-button css-10orgh1"
+              data-testid="see-detail-button-AX321"
+              type="button"
+            >
+              See Detail
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="chakra-stack css-kzjvz"
+    />
+    <div
+      class="chakra-group css-bs4sm6"
+    >
+      <button
+        class="chakra-button css-1a72x65"
+        data-first=""
+        data-group-item=""
+        data-testid="prev-page-button"
+        disabled=""
+        style="--group-count: 3; --group-index: 0;"
+        type="button"
+      >
+        Prev
+      </button>
+      <div
+        class="css-1bk5a1r"
+        data-between=""
+        data-group-item=""
+        style="--group-count: 3; --group-index: 1;"
+      >
+        <p
+          class="css-nh0ii3"
+        >
+          Página 
+          1
+           de 
+          1
+        </p>
+      </div>
+      <button
+        class="chakra-button css-1a72x65"
+        data-group-item=""
+        data-last=""
+        data-testid="next-page-button"
+        disabled=""
+        style="--group-count: 3; --group-index: 2;"
+        type="button"
+      >
+        Next
+      </button>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Testing reservations view 5`] = `
+<div>
+  <div
+    class="chakra-stack css-w0lo7x"
+  >
+    <h2
+      class="chakra-heading css-1rlekii"
+    >
+      Reservations
+    </h2>
+    <div
+      class="chakra-stack css-1lfef2u"
+    >
+      <div
+        class="chakra-field__root css-13f87cb"
+        data-part="root"
+        data-scope="field"
+        id="field::_r_1_"
+        role="group"
+      >
+        <label
+          class="chakra-field__label css-65zcwe"
+          data-part="label"
+          data-scope="field"
+          for="_r_1_"
+          id="field::_r_1_::label"
+        >
+          Nombre del pasajero
+        </label>
+        <input
+          class="chakra-input css-ee9xfg"
+          data-part="input"
+          data-scope="field"
+          data-testid="passenger-name-input"
+          id="_r_1_"
+          placeholder="Ej. Ana Torres"
+          value="El gato negro con corbata"
+        />
+      </div>
+      <div
+        class="chakra-field__root css-13f87cb"
+        data-part="root"
+        data-scope="field"
+        id="field::_r_2_"
+        role="group"
+      >
+        <label
+          class="chakra-field__label css-65zcwe"
+          data-part="label"
+          data-scope="field"
+          for="_r_2_"
+          id="field::_r_2_::label"
+        >
+          Número de reservación
+        </label>
+        <input
+          class="chakra-input css-ee9xfg"
+          data-part="input"
+          data-scope="field"
+          data-testid="reservation-number-input"
+          id="_r_2_"
+          placeholder="Ej. AX321"
+          value="AAAA"
+        />
+      </div>
+      <button
+        class="chakra-button css-1chxk3a"
+        data-testid="search-submit-button"
+        type="submit"
+      >
+        Buscar
+      </button>
+    </div>
+    <div
+      class="chakra-stack css-kzjvz"
+    />
+    <div
+      class="chakra-stack css-kzjvz"
+    >
+      <h2
+        class="chakra-heading css-gehb2b"
+      >
+        No reservations found.
+      </h2>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`Testing reservations view 6`] = `
+<div>
+  <div
+    class="chakra-stack css-w0lo7x"
+  >
+    <div
+      aria-hidden="true"
+      class="chakra-dialog__backdrop css-1uwti80"
+      data-aria-hidden=""
+      data-part="backdrop"
+      data-scope="dialog"
+      data-state="open"
+      dir="ltr"
+      id="dialog:_r_0_:backdrop"
+      style="--layer-index: 0;"
+    />
+    <div
+      class="chakra-dialog__positioner css-30hw4j"
+      data-part="positioner"
+      data-scope="dialog"
+      dir="ltr"
+      id="dialog:_r_0_:positioner"
+      style="--layer-index: 0;"
+    >
+      <div
+        aria-describedby="dialog:_r_0_:description"
+        aria-labelledby="dialog:_r_0_:title"
+        aria-modal="true"
+        class="chakra-dialog__content css-jvh1tc"
+        data-part="content"
+        data-scope="dialog"
+        data-state="open"
+        dir="ltr"
+        id="dialog:_r_0_:content"
+        role="alertdialog"
+        style="--layer-index: 0; --nested-layer-count: 0; pointer-events: auto;"
+        tabindex="-1"
+      >
+        <div
+          class="css-1owpt5y"
+        >
+          <div
+            class="css-1toz341"
+          >
+            <svg
+              fill="none"
+              height="60"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2.5"
+              viewBox="0 0 24 24"
+              width="60"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <circle
+                cx="12"
+                cy="12"
+                r="10"
+              />
+              <path
+                d="m15 9-6 6"
+              />
+              <path
+                d="m9 9 6 6"
+              />
+            </svg>
+          </div>
+          <div>
+            <h2
+              class="chakra-dialog__title css-2ups9h"
+              data-part="title"
+              data-scope="dialog"
+              dir="ltr"
+              id="dialog:_r_0_:title"
+            >
+              Error
+            </h2>
+            <div
+              class="chakra-dialog__description css-lu2iaj"
+              data-part="description"
+              data-scope="dialog"
+              dir="ltr"
+              id="dialog:_r_0_:description"
+            >
+              An error has occurred with our services.
+            </div>
+          </div>
+          <div
+            class="css-1fqxo7i"
+          >
+            <button
+              class="chakra-button css-vyuf3w"
+              type="button"
+            >
+              Accept
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <h2
+      aria-hidden="true"
+      class="chakra-heading css-1rlekii"
+      data-aria-hidden=""
+    >
+      Reservations
+    </h2>
+    <div
+      aria-hidden="true"
+      class="chakra-stack css-1lfef2u"
+      data-aria-hidden=""
+    >
+      <div
+        class="chakra-field__root css-13f87cb"
+        data-part="root"
+        data-scope="field"
+        id="field::_r_1_"
+        role="group"
+      >
+        <label
+          class="chakra-field__label css-65zcwe"
+          data-part="label"
+          data-scope="field"
+          for="_r_1_"
+          id="field::_r_1_::label"
+        >
+          Nombre del pasajero
+        </label>
+        <input
+          class="chakra-input css-ee9xfg"
+          data-part="input"
+          data-scope="field"
+          data-testid="passenger-name-input"
+          id="_r_1_"
+          placeholder="Ej. Ana Torres"
+          value="error"
+        />
+      </div>
+      <div
+        class="chakra-field__root css-13f87cb"
+        data-part="root"
+        data-scope="field"
+        id="field::_r_2_"
+        role="group"
+      >
+        <label
+          class="chakra-field__label css-65zcwe"
+          data-part="label"
+          data-scope="field"
+          for="_r_2_"
+          id="field::_r_2_::label"
+        >
+          Número de reservación
+        </label>
+        <input
+          class="chakra-input css-ee9xfg"
+          data-part="input"
+          data-scope="field"
+          data-testid="reservation-number-input"
+          id="_r_2_"
+          placeholder="Ej. AX321"
+          value="error"
+        />
+      </div>
+      <button
+        class="chakra-button css-1chxk3a"
+        data-testid="search-submit-button"
+        type="submit"
+      >
+        Buscar
+      </button>
+    </div>
+    <div
+      aria-hidden="true"
+      class="chakra-stack css-kzjvz"
+      data-aria-hidden=""
+    />
+    <div
+      aria-hidden="true"
+      class="chakra-stack css-kzjvz"
+      data-aria-hidden=""
+    >
+      <h2
+        class="chakra-heading css-gehb2b"
+      >
+        No reservations found.
+      </h2>
+    </div>
+  </div>
+</div>
+`;

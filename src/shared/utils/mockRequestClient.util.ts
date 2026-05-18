@@ -1,6 +1,6 @@
 import { createSuccessResponse, createErrorResponse , type IRequestClientUtil, type TResponse} from './requestClient.util'
 
-interface IRestMock {
+export interface IRestMock {
   toMatchWithURL: string
   toMatchWithMethod: 'GET' | 'POST' | 'PUT' | 'PATCH' | 'DELETE'
   status: number
@@ -12,7 +12,7 @@ export interface IRestClientUtilMock extends IRequestClientUtil {
   setMockList: (mockList: Array<IRestMock>) => void
 }
 
-export const useRestClientMock = (): IRestClientUtilMock => {
+export const createRequestClientMockedUtil = (): IRestClientUtilMock => {
   let mockList: Array<IRestMock> = []
 
   const setMockList: IRestClientUtilMock['setMockList'] = (mockListParam) => {

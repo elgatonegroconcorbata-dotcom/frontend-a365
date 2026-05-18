@@ -1,15 +1,16 @@
 import "./App.css";
 import { BrowserRouter } from "react-router-dom";
-import Router from "./modules/Router/Router";
-import environmentUtil from "../shared/utils/environment.util";
-
+import { Router } from "./modules/Router/Router";
+import { requestClientUtil } from "../shared/utils/requestClient.util";
+import { environmentUtil } from "../shared/utils/createEnvironment.util";
 function App() {
-
-  console.log(environmentUtil.baseUrl)
-
+  
   return (
       <BrowserRouter>
-        <Router />
+        <Router 
+          requestClientUtil={requestClientUtil}
+          environment={environmentUtil}
+        />
       </BrowserRouter>
   );
 }

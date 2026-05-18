@@ -14,7 +14,8 @@
     "test": "vitest",
     "test:ui": "vitest --ui",
     "test:run": "vitest run",
-    "test:coverage": "vitest run --coverage"
+    "coverage": "vitest run --coverage",
+    "report": "npx http-server ./coverage"
   },
   "dependencies": {
     "@chakra-ui/react": "^3.35.0",
